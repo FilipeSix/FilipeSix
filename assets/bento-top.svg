@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280" role="img" aria-label="Filipe Matias profile overview">
+  <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#121215" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+    <linearGradient id="top-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="35%" stop-color="#ffffff" stop-opacity="0.14" />
+      <stop offset="70%" stop-color="#ffffff" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="subtle-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+    <radialGradient id="grid-fade" cx="85%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <mask id="hero-grid-mask">
+      <rect x="0" y="0" width="636" height="280" fill="url(#grid-fade)" />
+    </mask>
+    <clipPath id="hero-clip">
+      <rect x="0" y="0" width="636" height="280" rx="18" />
+    </clipPath>
+    <clipPath id="stats-clip">
+      <rect x="652" y="0" width="348" height="280" rx="18" />
+    </clipPath>
+  </defs>
+  
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+  </style>
+
+
+  <!-- CARD 1: HERO IDENTITY -->
+  <g clip-path="url(#hero-clip)">
+    <rect x="0" y="0" width="636" height="280" fill="url(#card-bg)" />
+    <rect x="0" y="0" width="636" height="280" fill="url(#subtle-grid)" mask="url(#hero-grid-mask)" />
+    <rect x="18" y="0.5" width="600" height="1" fill="url(#top-sheen)" />
+  </g>
+  <rect x="0.5" y="0.5" width="635" height="279" rx="18" fill="none" stroke="#232329" stroke-width="1" />
+
+  <!-- Live status pill -->
+  <rect x="32" y="28" width="218" height="26" rx="13" fill="#18181b" stroke="#27272a" stroke-width="1" />
+  <circle cx="47" cy="41" r="3.5" fill="#22c55e" />
+  <text x="58" y="45" class="mono" font-size="11" letter-spacing="0.06em" fill="#a1a1aa">BRAZIL · BUILDING &amp; LEARNING</text>
+
+  <!-- Name & handle -->
+  <text x="32" y="106" class="sans" font-size="40" font-weight="700" letter-spacing="-0.03em" fill="#fafafa">Filipe Matias</text>
+  <text x="278" y="106" class="mono" font-size="16" fill="#52525b">@FilipeSix</text>
+
+  <!-- Concise natural bio -->
+  <text x="32" y="146" class="sans" font-size="15.5" fill="#a1a1aa">Studying Python and Machine Learning from the ground up,</text>
+  <text x="32" y="170" class="sans" font-size="15.5" fill="#a1a1aa">building desktop tools on the path to AI Engineering.</text>
+
+  <!-- Divider above stack -->
+  <line x1="32" y1="202" x2="604" y2="202" stroke="#1f1f24" stroke-width="1" />
+
+  <!-- Stack pills -->
+  <rect x="32" y="220" width="74" height="28" rx="8" fill="#18181b" stroke="#27272a" stroke-width="1" />
+  <text x="69.0" y="238.5" text-anchor="middle" class="mono" font-size="11.5" fill="#d4d4d8">Python</text>
+  <rect x="114" y="220" width="136" height="28" rx="8" fill="#18181b" stroke="#27272a" stroke-width="1" />
+  <text x="182.0" y="238.5" text-anchor="middle" class="mono" font-size="11.5" fill="#d4d4d8">Machine Learning</text>
+  <rect x="258" y="220" width="58" height="28" rx="8" fill="#18181b" stroke="#27272a" stroke-width="1" />
+  <text x="287.0" y="238.5" text-anchor="middle" class="mono" font-size="11.5" fill="#d4d4d8">Rust</text>
+  <rect x="324" y="220" width="62" height="28" rx="8" fill="#18181b" stroke="#27272a" stroke-width="1" />
+  <text x="355.0" y="238.5" text-anchor="middle" class="mono" font-size="11.5" fill="#d4d4d8">Tauri</text>
+  <rect x="394" y="220" width="96" height="28" rx="8" fill="#18181b" stroke="#27272a" stroke-width="1" />
+  <text x="442.0" y="238.5" text-anchor="middle" class="mono" font-size="11.5" fill="#d4d4d8">TypeScript</text>
+
+  <!-- CARD 2: LIVE GITHUB ACTIVITY -->
+  <g clip-path="url(#stats-clip)">
+    <rect x="652" y="0" width="348" height="280" fill="url(#card-bg)" />
+    <rect x="670" y="0.5" width="312" height="1" fill="url(#top-sheen)" />
+  </g>
+  <rect x="652.5" y="0.5" width="347" height="279" rx="18" fill="none" stroke="#232329" stroke-width="1" />
+
+  <text x="682" y="42" class="mono" font-size="11" letter-spacing="0.09em" fill="#71717a">ACTIVITY · LAST 14 WEEKS</text>
+
+  <!-- Big tabular metric -->
+  <text x="682" y="96" class="sans" font-size="44" font-weight="700" letter-spacing="-0.03em" fill="#fafafa">223</text>
+  <text x="770" y="95" class="sans" font-size="14.5" fill="#71717a">commits (1y)</text>
+
+  <!-- Real 14-week bar chart -->
+  <rect x="682" y="199" width="13" height="5" rx="3.5" fill="#1f1f24" />
+  <rect x="703" y="194" width="13" height="10" rx="3.5" fill="#52525b" />
+  <rect x="724" y="199" width="13" height="5" rx="3.5" fill="#1f1f24" />
+  <rect x="745" y="194" width="13" height="10" rx="3.5" fill="#52525b" />
+  <rect x="766" y="194" width="13" height="10" rx="3.5" fill="#52525b" />
+  <rect x="787" y="199" width="13" height="5" rx="3.5" fill="#1f1f24" />
+  <rect x="808" y="199" width="13" height="5" rx="3.5" fill="#1f1f24" />
+  <rect x="829" y="177" width="13" height="27" rx="3.5" fill="#52525b" />
+  <rect x="850" y="199" width="13" height="5" rx="3.5" fill="#1f1f24" />
+  <rect x="871" y="184" width="13" height="20" rx="3.5" fill="#52525b" />
+  <rect x="892" y="178" width="13" height="26" rx="3.5" fill="#52525b" />
+  <rect x="913" y="169" width="13" height="35" rx="3.5" fill="#a1a1aa" />
+  <rect x="934" y="130" width="13" height="74" rx="3.5" fill="#fafafa" />
+  <rect x="955" y="194" width="13" height="10" rx="3.5" fill="#52525b" />
+
+  <!-- Bottom micro stats -->
+  <line x1="682" y1="224" x2="970" y2="224" stroke="#1f1f24" stroke-width="1" />
+  <text x="682" y="252" class="mono" font-size="12" fill="#e4e4e7">18 <tspan fill="#71717a">repos</tspan></text>
+  <text x="782" y="252" class="mono" font-size="12" fill="#e4e4e7">10 <tspan fill="#71717a">public</tspan></text>
+  <text x="896" y="252" class="mono" font-size="12" fill="#e4e4e7">1 <tspan fill="#71717a">stars</tspan></text>
+</svg>

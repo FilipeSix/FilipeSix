@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Filipe Matias — Aspiring AI Engineer">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="55%" stop-color="#0d1322" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+
+    <radialGradient id="glow-cyan" cx="82%" cy="28%" r="42%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-violet" cx="62%" cy="85%" r="38%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.18" />
+      <stop offset="65%" stop-color="#818cf8" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="edge-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.25" />
+    </linearGradient>
+
+    <pattern id="dot-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.12" />
+    </pattern>
+
+    <clipPath id="card-clip">
+      <rect x="0" y="0" width="1200" height="280" rx="16" ry="16" />
+    </clipPath>
+
+    <style>
+      .eyebrow {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 12.5px;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        fill: #38bdf8;
+      }
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 46px;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+        fill: #f8fafc;
+      }
+      .subtitle {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 18px;
+        font-weight: 400;
+        fill: #94a3b8;
+      }
+      .terminal {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 13px;
+        fill: #64748b;
+      }
+      .terminal-cmd {
+        fill: #cbd5e1;
+      }
+      .terminal-flag {
+        fill: #818cf8;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      .node-pulse-1 { animation: pulse 3.6s ease-in-out infinite; }
+      .node-pulse-2 { animation: pulse 4.2s ease-in-out 1.1s infinite; }
+      .node-pulse-3 { animation: pulse 3.2s ease-in-out 2.0s infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Background -->
+    <rect width="1200" height="280" fill="url(#bg-grad)" />
+    <rect width="1200" height="280" fill="url(#dot-grid)" />
+    <rect width="1200" height="280" fill="url(#glow-cyan)" />
+    <rect width="1200" height="280" fill="url(#glow-violet)" />
+
+    <!-- Subtle top accent bar -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accent-line)" opacity="0.85" />
+
+    <!-- Neural Network Graphic (Right Side) -->
+    <g transform="translate(800, 32)" stroke-linecap="round">
+      <!-- Layer 1 -> Layer 2 edges -->
+      <g stroke="url(#edge-grad)" stroke-width="1.2">
+        <line x1="30" y1="44" x2="145" y2="26" />
+        <line x1="30" y1="44" x2="145" y2="86" />
+        <line x1="30" y1="44" x2="145" y2="146" />
+        <line x1="30" y1="108" x2="145" y2="26" />
+        <line x1="30" y1="108" x2="145" y2="86" />
+        <line x1="30" y1="108" x2="145" y2="146" />
+        <line x1="30" y1="108" x2="145" y2="196" />
+        <line x1="30" y1="172" x2="145" y2="86" />
+        <line x1="30" y1="172" x2="145" y2="146" />
+        <line x1="30" y1="172" x2="145" y2="196" />
+      </g>
+
+      <!-- Layer 2 -> Layer 3 edges -->
+      <g stroke="url(#edge-grad)" stroke-width="1.2">
+        <line x1="145" y1="26" x2="260" y2="58" />
+        <line x1="145" y1="26" x2="260" y2="112" />
+        <line x1="145" y1="86" x2="260" y2="58" />
+        <line x1="145" y1="86" x2="260" y2="112" />
+        <line x1="145" y1="86" x2="260" y2="166" />
+        <line x1="145" y1="146" x2="260" y2="58" />
+        <line x1="145" y1="146" x2="260" y2="112" />
+        <line x1="145" y1="146" x2="260" y2="166" />
+        <line x1="145" y1="196" x2="260" y2="112" />
+        <line x1="145" y1="196" x2="260" y2="166" />
+      </g>
+
+      <!-- Layer 3 -> Output edge -->
+      <g stroke="url(#edge-grad)" stroke-width="1.4">
+        <line x1="260" y1="58" x2="345" y2="112" />
+        <line x1="260" y1="112" x2="345" y2="112" />
+        <line x1="260" y1="166" x2="345" y2="112" />
+      </g>
+
+      <!-- Layer 1 Nodes -->
+      <circle cx="30" cy="44" r="5" fill="#0d1322" stroke="#38bdf8" stroke-width="2" />
+      <circle cx="30" cy="108" r="5" fill="#38bdf8" class="node-pulse-1" />
+      <circle cx="30" cy="172" r="5" fill="#0d1322" stroke="#38bdf8" stroke-width="2" />
+
+      <!-- Layer 2 Nodes -->
+      <circle cx="145" cy="26" r="5.5" fill="#0d1322" stroke="#60a5fa" stroke-width="2" />
+      <circle cx="145" cy="86" r="6" fill="#38bdf8" class="node-pulse-2" />
+      <circle cx="145" cy="146" r="5.5" fill="#0d1322" stroke="#818cf8" stroke-width="2" />
+      <circle cx="145" cy="196" r="5" fill="#0d1322" stroke="#818cf8" stroke-width="2" />
+
+      <!-- Layer 3 Nodes -->
+      <circle cx="260" cy="58" r="5.5" fill="#0d1322" stroke="#818cf8" stroke-width="2" />
+      <circle cx="260" cy="112" r="6" fill="#818cf8" class="node-pulse-3" />
+      <circle cx="260" cy="166" r="5.5" fill="#0d1322" stroke="#a78bfa" stroke-width="2" />
+
+      <!-- Output Node -->
+      <circle cx="345" cy="112" r="14" fill="#38bdf8" fill-opacity="0.14" class="node-pulse-1" />
+      <circle cx="345" cy="112" r="7" fill="#38bdf8" stroke="#f8fafc" stroke-width="2" />
+    </g>
+
+    <!-- Left Content -->
+    <g transform="translate(56, 54)">
+      <!-- Eyebrow pill -->
+      <rect x="0" y="0" width="320" height="28" rx="14" fill="#38bdf8" fill-opacity="0.1" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1" />
+      <circle cx="16" cy="14" r="3.5" fill="#38bdf8" class="node-pulse-1" />
+      <text x="29" y="18.5" class="eyebrow">ASPIRING AI ENGINEER · BRAZIL</text>
+
+      <!-- Main Name -->
+      <text x="0" y="88" class="title">Filipe Matias</text>
+
+      <!-- Subtitle -->
+      <text x="0" y="122" class="subtitle">Studying Python &amp; Machine Learning — building real projects with AI.</text>
+
+      <!-- Terminal prompt line -->
+      <rect x="0" y="148" width="520" height="34" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="16" y="170" class="terminal">
+        <tspan fill="#38bdf8">~</tspan>
+        <tspan>/filipesix  $ </tspan>
+        <tspan class="terminal-cmd">python learn.py </tspan>
+        <tspan class="terminal-flag">--track</tspan>
+        <tspan class="terminal-cmd"> ai-engineering</tspan>
+      </text>
+    </g>
+
+    <!-- Subtle outer border -->
+    <rect x="0.5" y="0.5" width="1199" height="279" rx="16" ry="16" fill="none" stroke="#1e293b" stroke-width="1" />
+  </g>
+</svg>

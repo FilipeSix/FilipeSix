@@ -71,8 +71,8 @@
     <tspan x="405" y="278" class="cc">. </tspan><tspan class="key">crivo</tspan><tspan class="cc"> ................... </tspan><tspan class="value">local-first study organizer</tspan>
     <tspan x="405" y="300" class="cc">. </tspan><tspan class="key">discord-tunnel</tspan><tspan class="cc"> ......... </tspan><tspan class="value">Windows split-tunneling tool</tspan>
     <tspan x="405" y="338" class="section">— GitHub Stats ————————————————————————————————————————</tspan>
-    <tspan x="405" y="364" class="cc">. </tspan><tspan class="key">Repos</tspan><tspan class="cc"> .......................... </tspan><tspan class="value" id="stat_repos">10 public (18 total)</tspan>
-    <tspan x="405" y="386" class="cc">. </tspan><tspan class="key">Commits (1y)</tspan><tspan class="cc"> .................................... </tspan><tspan class="value" id="stat_commits">222</tspan>
+    <tspan x="405" y="364" class="cc">. </tspan><tspan class="key">Repos</tspan><tspan class="cc"> .......................... </tspan><tspan class="value" id="stat_repos">10 public (10 total)</tspan>
+    <tspan x="405" y="386" class="cc">. </tspan><tspan class="key">Commits (1y)</tspan><tspan class="cc"> .................................... </tspan><tspan class="value" id="stat_commits">132</tspan>
     <tspan x="405" y="408" class="cc">. </tspan><tspan class="key">Stars</tspan><tspan class="cc"> ............................................. </tspan><tspan class="value" id="stat_stars">1</tspan>
     <tspan x="405" y="430" class="cc">. </tspan><tspan class="key">Followers</tspan><tspan class="cc"> ......................................... </tspan><tspan class="value" id="stat_followers">2</tspan>
   </text>

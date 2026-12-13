@@ -28,20 +28,20 @@
   <text x="28" y="32" class="mono" font-size="10.5" letter-spacing="0.1em" fill="#71717a">LANGUAGE DISTRIBUTION</text>
   <text x="972" y="32" text-anchor="end" class="mono" font-size="10.5" letter-spacing="0.08em" fill="#52525b">GITHUB REPOS · LIVE</text>
 
-  <rect x="28.0" y="48" width="560.3" height="10" rx="4" fill="#fafafa" />
-  <rect x="591.3" y="48" width="232.3" height="10" rx="4" fill="#a1a1aa" />
-  <rect x="826.6" y="48" width="91.0" height="10" rx="4" fill="#71717a" />
-  <rect x="920.6" y="48" width="30.3" height="10" rx="4" fill="#52525b" />
-  <rect x="954.0" y="48" width="18.0" height="10" rx="4" fill="#3f3f46" />
+  <rect x="28.0" y="48" width="508.1" height="10" rx="4" fill="#fafafa" />
+  <rect x="539.1" y="48" width="370.3" height="10" rx="4" fill="#a1a1aa" />
+  <rect x="912.4" y="48" width="25.8" height="10" rx="4" fill="#71717a" />
+  <rect x="941.3" y="48" width="15.3" height="10" rx="4" fill="#52525b" />
+  <rect x="959.6" y="48" width="12.4" height="10" rx="4" fill="#3f3f46" />
 
   <rect x="28.0" y="76" width="8" height="8" rx="2" fill="#fafafa" />
-  <text x="42.0" y="84" class="mono" font-size="12" fill="#e4e4e7">TypeScript <tspan fill="#71717a">60.1%</tspan></text>
-  <rect x="186.4" y="76" width="8" height="8" rx="2" fill="#a1a1aa" />
-  <text x="200.4" y="84" class="mono" font-size="12" fill="#e4e4e7">Rust <tspan fill="#71717a">24.9%</tspan></text>
+  <text x="42.0" y="84" class="mono" font-size="12" fill="#e4e4e7">Rust <tspan fill="#71717a">54.5%</tspan></text>
+  <rect x="142.0" y="76" width="8" height="8" rx="2" fill="#a1a1aa" />
+  <text x="156.0" y="84" class="mono" font-size="12" fill="#e4e4e7">TypeScript <tspan fill="#71717a">39.7%</tspan></text>
   <rect x="300.4" y="76" width="8" height="8" rx="2" fill="#71717a" />
-  <text x="314.4" y="84" class="mono" font-size="12" fill="#e4e4e7">CSS <tspan fill="#71717a">9.8%</tspan></text>
+  <text x="314.4" y="84" class="mono" font-size="12" fill="#e4e4e7">CSS <tspan fill="#71717a">2.8%</tspan></text>
   <rect x="399.6" y="76" width="8" height="8" rx="2" fill="#52525b" />
-  <text x="413.6" y="84" class="mono" font-size="12" fill="#e4e4e7">PLpgSQL <tspan fill="#71717a">3.3%</tspan></text>
-  <rect x="528.4" y="76" width="8" height="8" rx="2" fill="#3f3f46" />
-  <text x="542.4" y="84" class="mono" font-size="12" fill="#e4e4e7">Python <tspan fill="#71717a">1.9%</tspan></text>
+  <text x="413.6" y="84" class="mono" font-size="12" fill="#e4e4e7">Python <tspan fill="#71717a">1.6%</tspan></text>
+  <rect x="521.0" y="76" width="8" height="8" rx="2" fill="#3f3f46" />
+  <text x="535.0" y="84" class="mono" font-size="12" fill="#e4e4e7">HTML <tspan fill="#71717a">1.3%</tspan></text>
 </svg>

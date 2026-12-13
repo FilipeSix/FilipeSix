@@ -1,3 +1,4 @@
+import collections
 import json
 import os
 import urllib.request
@@ -236,15 +237,84 @@ def build_track_card() -> str:
 """
 
 
+def build_bento_bottom(langs: list[tuple[str, float]]) -> str:
+    shades = ["#fafafa", "#a1a1aa", "#71717a", "#52525b", "#3f3f46"]
+    top = langs[:5] if langs else [("TypeScript", 59.1), ("Rust", 24.5), ("CSS", 9.6), ("Python", 6.8)]
+    total_pct = sum(p for _, p in top) or 100.0
+    norm = [(name, (pct / total_pct) * 100.0) for name, pct in top]
+
+    bar_x = 28.0
+    bar_w = 944.0
+    gap = 3.0
+    usable_w = bar_w - gap * max(0, len(norm) - 1)
+
+    bar_rects = []
+    cx = bar_x
+    for i, (_, pct) in enumerate(norm):
+        w = max(8.0, usable_w * (pct / 100.0))
+        if i == len(norm) - 1:
+            w = max(8.0, (bar_x + bar_w) - cx)
+        fill = shades[i % len(shades)]
+        bar_rects.append(f'  <rect x="{cx:.1f}" y="48" width="{w:.1f}" height="10" rx="4" fill="{fill}" />')
+        cx += w + gap
+
+    legend_svg = []
+    lx = 28.0
+    for i, (name, pct) in enumerate(norm):
+        fill = shades[i % len(shades)]
+        pct_str = f"{pct:.1f}%"
+        legend_svg.append(f'  <rect x="{lx:.1f}" y="76" width="8" height="8" rx="2" fill="{fill}" />')
+        legend_svg.append(
+            f'  <text x="{lx + 14:.1f}" y="84" class="mono" font-size="12" fill="#e4e4e7">'
+            f'{escape(name)} <tspan fill="#71717a">{pct_str}</tspan></text>'
+        )
+        lx += 14 + (len(name) + len(pct_str) + 1) * 7.4 + 26
+
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 108" width="1000" height="108" role="img" aria-label="Language distribution">
+  <defs>
+    <linearGradient id="bbg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#121215" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+    <linearGradient id="bsheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  {COMMON_STYLE}
+
+  <rect x="0.5" y="0.5" width="999" height="107" rx="18" fill="url(#bbg)" stroke="#232329" stroke-width="1" />
+  <rect x="24" y="0.5" width="952" height="1" fill="url(#bsheen)" />
+
+  <text x="28" y="32" class="mono" font-size="10.5" letter-spacing="0.1em" fill="#71717a">LANGUAGE DISTRIBUTION</text>
+  <text x="972" y="32" text-anchor="end" class="mono" font-size="10.5" letter-spacing="0.08em" fill="#52525b">GITHUB REPOS · LIVE</text>
+
+{chr(10).join(bar_rects)}
+
+{chr(10).join(legend_svg)}
+</svg>
+"""
+
+
 def fetch_github_stats(token: str, username: str) -> dict:
     query = """
     query($login: String!) {
       user(login: $login) {
-        repositories(first: 100, ownerAffiliations: OWNER) {
+        repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
           totalCount
           nodes {
             stargazerCount
             isPrivate
+            languages(first: 8, orderBy: {field: SIZE, direction: DESC}) {
+              edges {
+                size
+                node {
+                  name
+                }
+              }
+            }
           }
         }
         followers {
@@ -288,12 +358,20 @@ def fetch_github_stats(token: str, username: str) -> dict:
         sum(day["contributionCount"] for day in w["contributionDays"])
         for w in cc["contributionCalendar"]["weeks"]
     ]
+    lang_bytes: collections.Counter = collections.Counter()
+    for repo in nodes:
+        for edge in repo.get("languages", {}).get("edges", []):
+            lang_bytes[edge["node"]["name"]] += edge["size"]
+    total_bytes = sum(lang_bytes.values()) or 1
+    top_langs = [(name, round(size * 100.0 / total_bytes, 1)) for name, size in lang_bytes.most_common(5)]
+
     return {
         "public_repos": public_repos,
         "total_repos": total_repos,
         "commits": commits,
         "stars": stars,
         "recent_weeks": weeks[-14:],
+        "top_langs": top_langs,
     }
 
 
@@ -314,6 +392,13 @@ def main() -> None:
             "commits": 223,
             "stars": 1,
             "recent_weeks": [0, 4, 0, 5, 2, 0, 0, 32, 0, 23, 30, 41, 87, 3],
+            "top_langs": [
+                ("TypeScript", 59.1),
+                ("Rust", 24.5),
+                ("CSS", 9.6),
+                ("PLpgSQL", 3.2),
+                ("Python", 1.9),
+            ],
         }
 
     (assets / "bento-top.svg").write_text(build_bento_top(stats), encoding="utf-8")
@@ -338,6 +423,7 @@ def main() -> None:
         encoding="utf-8",
     )
     (assets / "card-track.svg").write_text(build_track_card(), encoding="utf-8")
+    (assets / "bento-bottom.svg").write_text(build_bento_bottom(stats["top_langs"]), encoding="utf-8")
     print(f"Generated Bento Grid SVGs with stats: {stats}")
 
 

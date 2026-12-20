@@ -98,11 +98,11 @@
   <rect x="808" y="199" width="13" height="5" rx="3.5" fill="#1f1f24" />
   <rect x="829" y="199" width="13" height="5" rx="3.5" fill="#1f1f24" />
   <rect x="850" y="199" width="13" height="5" rx="3.5" fill="#1f1f24" />
-  <rect x="871" y="199" width="13" height="5" rx="3.5" fill="#1f1f24" />
-  <rect x="892" y="190" width="13" height="14" rx="3.5" fill="#52525b" />
-  <rect x="913" y="168" width="13" height="36" rx="3.5" fill="#a1a1aa" />
-  <rect x="934" y="130" width="13" height="74" rx="3.5" fill="#fafafa" />
-  <rect x="955" y="194" width="13" height="10" rx="3.5" fill="#52525b" />
+  <rect x="871" y="190" width="13" height="14" rx="3.5" fill="#52525b" />
+  <rect x="892" y="168" width="13" height="36" rx="3.5" fill="#a1a1aa" />
+  <rect x="913" y="130" width="13" height="74" rx="3.5" fill="#fafafa" />
+  <rect x="934" y="194" width="13" height="10" rx="3.5" fill="#52525b" />
+  <rect x="955" y="199" width="13" height="5" rx="3.5" fill="#1f1f24" />
 
   <!-- Bottom micro stats -->
   <line x1="682" y1="224" x2="970" y2="224" stroke="#1f1f24" stroke-width="1" />
